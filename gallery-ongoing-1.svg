@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4D8EC"/><stop offset=".8" stop-color="#F6EEDB"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="250" cy="170" r="80" fill="#F2C14E" opacity=".6"/>
+<g fill="#9AA7B4"><rect x="380" y="220" width="22" height="400"/><rect x="520" y="220" width="22" height="400"/><rect x="660" y="220" width="22" height="400"/><rect x="800" y="220" width="22" height="400"/></g>
+<g fill="#7D8995"><rect x="360" y="320" width="480" height="20"/><rect x="360" y="430" width="480" height="20"/><rect x="360" y="540" width="480" height="20"/></g>
+<rect x="402" y="450" width="118" height="90" fill="#DDE4EB"/><rect x="682" y="340" width="118" height="90" fill="#9DB8D3"/>
+<g stroke="#D4A62A" stroke-width="5" fill="none"><path d="M850 600V260M960 600V260M850 340h110M850 440h110M850 540h110M850 600L960 540M850 540L960 440M850 440L960 340M850 340L960 260"/></g>
+<path d="M240 620 L254 560 L240 500 L254 440 L240 380 L254 320 L240 260" fill="none" stroke="#B88A12" stroke-width="4"/>
+<rect x="238" y="140" width="5" height="480" fill="#D4A62A"/><rect x="252" y="140" width="5" height="480" fill="#D4A62A"/>
+<rect x="90" y="124" width="520" height="18" fill="#D4A62A"/><rect x="215" y="100" width="60" height="42" rx="5" fill="#0A2342"/>
+<path d="M247 100 L110 124 M247 100 L590 124" stroke="#7D8995" stroke-width="3"/>
+<path d="M500 142 V290" stroke="#4A5663" stroke-width="3"/><rect x="484" y="290" width="32" height="20" fill="#0A2342"/>
+<rect y="620" width="1200" height="180" fill="#5B6773"/><rect y="620" width="1200" height="14" fill="#6E7B88"/>
+<g fill="#E8B93C"><polygon points="140,700 156,664 172,700"/><polygon points="1010,720 1026,684 1042,720"/></g>
+<g fill="#8D5A3B"><circle cx="560" cy="574" r="12"/><circle cx="780" cy="474" r="12"/></g>
+<g fill="#fff"><path d="M546 570a14 14 0 0 1 28 0z"/><path d="M766 470a14 14 0 0 1 28 0z"/></g>
+<g fill="#E8B93C"><rect x="548" y="586" width="24" height="34" rx="6"/><rect x="768" y="486" width="24" height="34" rx="6"/></g>
+</svg>
